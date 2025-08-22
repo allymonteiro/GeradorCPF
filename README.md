@@ -11,6 +11,6 @@ Uma ferramenta de linha de comando feita em Python para gerar e validar números
 
 ## 🚀 Como Usar (Versão Executável para Windows)
 
-1. Vá para a **[Página de Releases](LINK_DA_SUA_RELEASE_AQUI)**.
+1. Vá para a **[Página de Releases](https://github.com/allymonteiro/GeradorCPF)**.
 2. Baixe o arquivo `cpf.exe` da versão mais recente.
 3. Dê dois cliques no `.exe` para executar e siga as instruções!
